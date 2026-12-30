@@ -3,12 +3,14 @@ from pathlib import Path
 
 import anthropic
 from dotenv import load_dotenv
+from escalations import EscalationSystem, escalate
 
 load_dotenv()
 client = anthropic.Anthropic()
 
 ROOT = Path(__file__).resolve().parent.parent
 RULES = (ROOT / "triage_rules.md").read_text(encoding="utf-8")
+ESCALATIONS = EscalationSystem(ROOT / "escalations.json")
 
 # The model's answer must match this shape
 SCHEMA = {
@@ -62,6 +64,7 @@ Set source to the article you used, or "none" if no article answers the ticket.
 Never promise a refund or an account change.
 If handing off, say a team member will follow up, and ask for any detail they need.
 Leave handoff_reason empty if handoff is false.
+Never ask for passwords or any card details.
 """
 
 
@@ -92,4 +95,7 @@ for line in lines:
         print(f"\n{ticket['id']} {label['category']} {label['priority']}")
         print(f"Hand off: {draft['handoff']} {draft['handoff_reason']}")
         print(f"Source: {draft['source']}")
+        if draft["handoff"]:
+            escalate(ESCALATIONS, ticket["id"], draft["handoff_reason"])
+            print("Escalation recorded")
         print(draft["reply"])
