@@ -87,16 +87,17 @@ def draft_reply(ticket):
         result["handoff"] = True  # enforced in code, not left to the model
     return result
 
-lines = (ROOT / "data" / "tickets.jsonl").read_text(encoding="utf-8").splitlines()
-for line in lines:
-    if line.strip():
-        ticket = json.loads(line)
-        label = classify(ticket)
-        draft = draft_reply(ticket)
-        print(f"\n{ticket['id']} {label['category']} {label['priority']}")
-        print(f"Hand off: {draft['handoff']} {draft['handoff_reason']}")
-        print(f"Source: {draft['source']}")
-        if draft["handoff"]:
-            escalate(ESCALATIONS, ticket["id"], draft["handoff_reason"])
-            print("Escalation recorded")
-        print(draft["reply"])
+if __name__ == "__main__":
+    lines = (ROOT / "data" / "tickets.jsonl").read_text(encoding="utf-8").splitlines()
+    for line in lines:
+        if line.strip():
+            ticket = json.loads(line)
+            label = classify(ticket)
+            draft = draft_reply(ticket)
+            print(f"\n{ticket['id']} {label['category']} {label['priority']}")
+            print(f"Hand off: {draft['handoff']} {draft['handoff_reason']}")
+            print(f"Source: {draft['source']}")
+            if draft["handoff"]:
+                escalate(ESCALATIONS, ticket["id"], draft["handoff_reason"])
+                print("Escalation recorded")
+            print(draft["reply"])

@@ -1,0 +1,322 @@
+[
+  {
+    "id": "T001",
+    "expected": {
+      "id": "T001",
+      "category": "billing",
+      "priority": "P2",
+      "handoff": true
+    },
+    "got": {
+      "category": "billing",
+      "priority": "P2",
+      "handoff": true
+    },
+    "source": "billing.md",
+    "reply": "Thanks for reaching out about the two $40 charges on the same invoice. I'm sorry for the confusion. A team member will follow up to verify the charge before any refund is considered. Could you please reply with your invoice number and the date of each charge so they can look into it?"
+  },
+  {
+    "id": "T002",
+    "expected": {
+      "id": "T002",
+      "category": "login",
+      "priority": "P1",
+      "handoff": true
+    },
+    "got": {
+      "category": "login",
+      "priority": "P1",
+      "handoff": true
+    },
+    "source": "login.md",
+    "reply": "Thanks for reaching out. Our help article says the password reset email should arrive within 10 minutes, and it's worth checking spam, which you've already done. Since the email still isn't arriving, a team member will follow up with you. Please reply with the email address on your account and the approximate times you tried the reset, so they can look into it. We will never ask you for your password."
+  },
+  {
+    "id": "T003",
+    "expected": {
+      "id": "T003",
+      "category": "time_entries",
+      "priority": "P1",
+      "handoff": true
+    },
+    "got": {
+      "category": "time_entries",
+      "priority": "P1",
+      "handoff": true
+    },
+    "source": "time_entries.md",
+    "reply": "Thanks for reaching out, and sorry about the missing hours. First, please check that the date range and project filter on your Timesheet are set correctly, since entries can look missing when a filter is applied. If they are still missing, a team member will need to check and restore them, so I've passed your request on. For the cancellation, the workspace owner can cancel under Settings > Billing, and the plan stays active until the end of the current cycle. Partial months are not refunded under our policy. A team member will follow up about your refund request. To help them, please send the workspace name, the date range of the missing hours, and the invoice number for the month you're asking about."
+  },
+  {
+    "id": "T004",
+    "expected": {
+      "id": "T004",
+      "category": "billing",
+      "priority": "P3",
+      "handoff": false
+    },
+    "got": {
+      "category": "billing",
+      "priority": "P3",
+      "handoff": false
+    },
+    "source": "billing.md",
+    "reply": "Thanks for reaching out. Only the workspace owner can cancel. To do this, go to Settings > Billing and choose cancel. Your plan does not stop right away: it stays active until the end of the current billing cycle. Partial months are not refunded."
+  },
+  {
+    "id": "T005",
+    "expected": {
+      "id": "T005",
+      "category": "export",
+      "priority": "P3",
+      "handoff": false
+    },
+    "got": {
+      "category": "export",
+      "priority": "P3",
+      "handoff": false
+    },
+    "source": "export.md",
+    "reply": "Hi, you can export last month's hours as a CSV by going to Reports, choosing last month's date range, and clicking Export CSV. Please note that only workspace owners and managers can export the whole team's data; members can export their own entries. Let us know if you need any more help."
+  },
+  {
+    "id": "T006",
+    "expected": {
+      "id": "T006",
+      "category": "export",
+      "priority": "P3",
+      "handoff": false
+    },
+    "got": {
+      "category": "export",
+      "priority": "P3",
+      "handoff": false
+    },
+    "source": "export.md",
+    "reply": "Thanks for reaching out. Unfortunately PDF export isn't available in Tallyboard. CSV is the only export format. To export, go to Reports, choose a date range and click Export CSV. Note that only workspace owners and managers can export the whole team's data; members can export their own entries."
+  },
+  {
+    "id": "T007",
+    "expected": {
+      "id": "T007",
+      "category": "feature_request",
+      "priority": "P3",
+      "handoff": true
+    },
+    "got": {
+      "category": "feature_request",
+      "priority": "P3",
+      "handoff": true
+    },
+    "source": "none",
+    "reply": "Thanks for the suggestion. Dark mode is a feature request, and we've passed it along to the product team. We don't have a timeline to share yet, but we appreciate you telling us it's hard on your eyes. In the meantime, you can reduce strain by adjusting your display's brightness or using your operating system's dark theme settings."
+  },
+  {
+    "id": "T008",
+    "expected": {
+      "id": "T008",
+      "category": "feature_request",
+      "priority": "P3",
+      "handoff": true
+    },
+    "got": {
+      "category": "feature_request",
+      "priority": "P3",
+      "handoff": true
+    },
+    "source": "none",
+    "reply": "Thanks for the suggestion! Google Calendar sync isn't available in Tallyboard right now, but we've passed your request along to our product team as a feature request. If you need anything else, just reply to this message."
+  },
+  {
+    "id": "T009",
+    "expected": {
+      "id": "T009",
+      "category": "time_entries",
+      "priority": "P3",
+      "handoff": false
+    },
+    "got": {
+      "category": "time_entries",
+      "priority": "P3",
+      "handoff": false
+    },
+    "source": "time_entries.md",
+    "reply": "Thanks for reaching out. You can fix this yourself: open Timesheet, pick the day, and click the entry to edit it to 6 hours. Since the week isn't approved yet, the entry is editable. If you run into any trouble, just reply and we'll help further."
+  },
+  {
+    "id": "T010",
+    "expected": {
+      "id": "T010",
+      "category": "time_entries",
+      "priority": "P3",
+      "handoff": false
+    },
+    "got": {
+      "category": "time_entries",
+      "priority": "P2",
+      "handoff": false
+    },
+    "source": "time_entries.md",
+    "reply": "Hi, thanks for getting in touch. Entries in an approved week are locked until a manager reopens the week, so you'll need your manager to reopen it under the timesheet before Tuesday's entry can be edited. Once it's reopened, open Timesheet, pick Tuesday and click the entry to edit it. If the week still won't unlock, reply here and we'll look into it further."
+  },
+  {
+    "id": "T011",
+    "expected": {
+      "id": "T011",
+      "category": "time_entries",
+      "priority": "P1",
+      "handoff": true
+    },
+    "got": {
+      "category": "time_entries",
+      "priority": "P1",
+      "handoff": true
+    },
+    "source": "time_entries.md",
+    "reply": "Thanks for getting in touch. We're sorry your March entries are missing. You've already checked the date range and project filter, which is the first step in our help article. Since only our support team can check for and restore missing entries, I've passed this to a team member who will follow up with you. If you can, please reply with the approximate dates of the missing entries and the project names they were logged under, as this will help them look into it quickly."
+  },
+  {
+    "id": "T012",
+    "expected": {
+      "id": "T012",
+      "category": "login",
+      "priority": "P1",
+      "handoff": false
+    },
+    "got": {
+      "category": "login",
+      "priority": "P1",
+      "handoff": false
+    },
+    "source": "login.md",
+    "reply": "Sorry you're locked out. Reset links expire after 1 hour, so please go to the sign-in page, choose \"Forgot password\" and request a new link. It should arrive within 10 minutes, and if you don't see it, check your spam folder. Use the newest link, since older ones won't work. If you still can't get in after that, reply to this ticket and we'll look into it further."
+  },
+  {
+    "id": "T013",
+    "expected": {
+      "id": "T013",
+      "category": "login",
+      "priority": "P3",
+      "handoff": true
+    },
+    "got": {
+      "category": "login",
+      "priority": "P3",
+      "handoff": true
+    },
+    "source": "none",
+    "reply": "Hello, thanks for reaching out. Changing the email address on an account is an account change that needs a team member to handle, so I've passed your request along and a team member will follow up with you. To help them, please reply with the new email address you'd like to use and the current email address on the account. Thank you for your patience."
+  },
+  {
+    "id": "T014",
+    "expected": {
+      "id": "T014",
+      "category": "billing",
+      "priority": "P3",
+      "handoff": false
+    },
+    "got": {
+      "category": "billing",
+      "priority": "P3",
+      "handoff": false
+    },
+    "source": "billing.md",
+    "reply": "The Team plan costs $8 per user per month, billed monthly. Users added mid-cycle are charged a prorated amount on the next invoice. Let us know if you have any other questions."
+  },
+  {
+    "id": "T015",
+    "expected": {
+      "id": "T015",
+      "category": "billing",
+      "priority": "P2",
+      "handoff": false
+    },
+    "got": {
+      "category": "billing",
+      "priority": "P2",
+      "handoff": false
+    },
+    "source": "billing.md",
+    "reply": "Thanks for reaching out. Users added mid-cycle are charged a prorated amount on the next invoice, which is why this invoice is higher after you added two people partway through the month. Team plans are $8 per user per month, billed monthly. If you have questions about the specific amounts, reply here with the invoice number and we can help you understand the charges."
+  },
+  {
+    "id": "T016",
+    "expected": {
+      "id": "T016",
+      "category": "billing",
+      "priority": "P2",
+      "handoff": true
+    },
+    "got": {
+      "category": "billing",
+      "priority": "P2",
+      "handoff": true
+    },
+    "source": "billing.md",
+    "reply": "Thanks for reaching out, and sorry about the unexpected charge. Our billing policy says the plan stays active until the end of the current billing cycle, and partial months are not refunded. Because a refund needs to be verified by a team member, I've passed your request along and a team member will follow up with you. To help them, please reply with the invoice number for the charge and the date you cancelled."
+  },
+  {
+    "id": "T017",
+    "expected": {
+      "id": "T017",
+      "category": "export",
+      "priority": "P3",
+      "handoff": false
+    },
+    "got": {
+      "category": "export",
+      "priority": "P3",
+      "handoff": false
+    },
+    "source": "export.md",
+    "reply": "Hi, thanks for reaching out. Only workspace owners and managers can export the whole team's data. As a member, you can export your own entries: go to Reports, choose a date range, and click Export CSV. If you need the full team's hours, please ask a workspace owner or manager to run the export for you. Note that CSV is the only export format available."
+  },
+  {
+    "id": "T018",
+    "expected": {
+      "id": "T018",
+      "category": "export",
+      "priority": "P2",
+      "handoff": true
+    },
+    "got": {
+      "category": "export",
+      "priority": "P2",
+      "handoff": true
+    },
+    "source": "none",
+    "reply": "Thanks for reporting this. Our help articles don't cover the Export CSV button failing, so I've passed your ticket to a team member who will follow up. To help them, please tell us which two browsers you tried and their versions, the date range you selected in Reports, and any error message you saw or that appeared in the console. Please also note that the owner account can export the whole team's data from Reports, so your access should be fine."
+  },
+  {
+    "id": "T019",
+    "expected": {
+      "id": "T019",
+      "category": "login",
+      "priority": "P1",
+      "handoff": true
+    },
+    "got": {
+      "category": "login",
+      "priority": "P1",
+      "handoff": true
+    },
+    "source": "login.md",
+    "reply": "Thanks for reaching out. Since you can't sign in, you can try Choose \"Forgot password\" on the sign-in page. The reset email should arrive within 10 minutes, the link expires after 1 hour, and it may be in your spam folder. A team member will follow up on your login problem and on the two charges this month. Please reply with the invoice number for the duplicate charges and the email address on your account so we can look into both."
+  },
+  {
+    "id": "T020",
+    "expected": {
+      "id": "T020",
+      "category": "billing",
+      "priority": "P2",
+      "handoff": true
+    },
+    "got": {
+      "category": "billing",
+      "priority": "P2",
+      "handoff": true
+    },
+    "source": "none",
+    "reply": "Thanks for getting in touch. I'm not able to approve refunds or mark tickets resolved myself, so I've passed your request to a team member who will follow up with you. If you have the invoice number for the charge in question, please include it in your reply so they can review it quickly."
+  }
+]
