@@ -65,6 +65,7 @@ Never promise a refund or an account change.
 If handing off, say a team member will follow up, and ask for any detail they need.
 Leave handoff_reason empty if handoff is false.
 Never ask for passwords or any card details.
+You cannot see accounts or records. Never say or imply that you checked them.
 """
 
 
